@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tahmid Sudad — NLP & XAI</title>
+  <meta name="description" content="Undergraduate researcher in NLP & Explainable AI — portfolio of interests and learning projects." />
+  <style>
+    /* --------- Simple single-file portfolio (HTML + CSS) --------- */
+    :root{
+      --bg: #f7fafc;       /* page background */
+      --card: #ffffff;     /* card background */
+      --ink: #0f1724;      /* main text */
+      --muted: #64748b;    /* muted text */
+      --accent: #06b6d4;   /* accent / links */
+      --maxw: 900px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--ink);
+      display:flex;
+      justify-content:center;
+      padding:28px 16px;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .page{
+      width:100%;
+      max-width:var(--maxw);
+    }
+
+    /* Header */
+    .hero{
+      background:linear-gradient(180deg, rgba(6,182,212,0.06), rgba(0,0,0,0));
+      border-radius:12px;
+      padding:28px;
+      display:flex;
+      gap:20px;
+      align-items:center;
+      box-shadow:0 6px 18px rgba(2,6,23,0.06);
+      margin-bottom:20px;
+    }
+
+    .photo{
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      overflow:hidden;
+      flex-shrink:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,#e6f7fb,#d9fbff);
+      border:3px solid rgba(6,182,212,0.18);
+    }
+
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .intro h1{
+      font-size:24px;
+      margin:0 0 6px 0;
+      letter-spacing:0.2px;
+    }
+    .intro p.role{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .intro p.links{
+      margin:8px 0 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .intro a{color:var(--accent);text-decoration:none}
+
+    /* Sections */
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:20px;
+      margin-bottom:16px;
+      box-shadow:0 4px 12px rgba(2,6,23,0.04);
+      border:1px solid rgba(2,6,23,0.03);
+    }
+
+    h2{
+      margin:0 0 10px 0;
+      font-size:18px;
+      color:var(--ink);
+    }
+    p, li{color:var(--ink);font-size:15px;line-height:1.5}
+    .muted{color:var(--muted);font-size:14px}
+
+    ul{padding-left:1.1rem}
+
+    .projects .project{
+      padding:10px;
+      border-radius:8px;
+      background:linear-gradient(180deg, rgba(6,182,212,0.02), rgba(0,0,0,0));
+      margin-bottom:10px;
+    }
+    .small{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:12px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:640px){
+      .hero{flex-direction:row;gap:14px;padding:18px}
+      .intro h1{font-size:20px}
+      .photo{width:100px;height:100px}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- HERO -->
+    <header class="hero" aria-label="Header">
+      <!-- To add your picture: put a file named "profile.jpg" in the same folder,
+           or change the src below to your image path or URL. If you don't have an image,
+           replace <img> with your initials or leave as-is. -->
+      <div class="photo" aria-hidden>
+        <!-- Example: <img src="profile.jpg" alt="Tahmid Sudad"> -->
+        <img src="./profile2.jpg" alt="Tahmid Sudad">
+      </div>
+
+      <div class="intro">
+        <h1>Tahmid Sudad</h1>
+        <p class="role">Undergraduate Researcher — NLP &amp; Explainable AI</p>
+        <p class="links small">
+          Email: <a href="tahmidsudad@gmail.com">tahmidsudad@gmail.com</a> ·
+          GitHub: <a href="https://github.com/Sudad13" target="_blank" rel="noopener">Sudad13</a>
+        </p>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="card" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am an undergraduate Computer Science student of Rajshahi University of Engineering and Technology (RUET) exploring Natural Language Processing (NLP)
+        and Explainable AI (XAI). I enjoy learning how language models work and finding ways to make
+        their decisions easier to understand for students and practitioners.
+      </p>
+      
+    </section>
+
+    <!-- RESEARCH INTERESTS -->
+    <section class="card" id="research-interests">
+      <h2>Research Interests</h2>
+      <ul>
+        <li>Explainable AI (model interpretability, LIME &amp; SHAP)</li>
+        <li>Transformer-based NLP models (BERT, DistilBERT, lightweight models)</li>
+        <li>Bias detection &amp; fairness in language systems</li>
+        <li>AI for education and text simplification</li>
+      </ul>
+    </section>
+
+    <!-- LEARNING PROJECTS -->
+    <section class="card projects" id="projects">
+      <h2>Learning Projects (In progress / Planned)</h2>
+
+      <div class="project">
+        <strong>1) Sentiment Classifier — (In progress)</strong>
+        <p class="small">
+          Basic sentiment model using BERT embeddings. Goal: create a simple demo and show
+          which words influence predictions.
+        </p>
+      </div>
+
+      <div class="project">
+        <strong>2) Explainable Text Classifier</strong>
+        <p class="small">
+          Experimenting with LIME and SHAP to visualize model decisions on short texts.
+          Plan: publish results and a small demo repository.
+        </p>
+      </div>
+
+      <div class="project">
+        <strong>3) Text Simplifier (Planned)</strong>
+        <p class="small">
+          A small tool to rewrite difficult sentences into easier ones for students.
+          Tech: rule-based + transformer fine-tuning.
+        </p>
+      </div>
+
+      
+    </section>
+
+    <!-- CONTACT -->
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p>If you want to collaborate, ask for help, or discuss ideas — email me:</p>
+      <p><a href="mailto:tahmidsudad@gmail.com">tahmidsudad@gmail.com</a></p>
+      
+    </section>
+
+  
+</body>
+</html>
